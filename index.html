@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>finora</title>
+</head>
+
+<body>
+
+    <header class="top">
+        <div class="top-left">
+            <h1>Finora</h1>
+        </div>
+
+        <nav class="sidebar-nav">
+
+            <a href="#">overview</a>
+            <a href="#">transaction</a>
+            <a href="#">analytics</a>
+            <a href="#">accounts</a>
+            <a href="#">wallet</a>
+
+        </nav>
+
+        <div class="top-right">
+            <a href="#" class="settings"><i class="fa-solid fa-gear"></i></a>
+            <a href="#" class="notification-button"><i class="fa-regular fa-bell"></i></a>
+            <a href="#" class="profile"><i class="fa-regular fa-circle-user"></i></a>
+
+        </div>
+    </header>
+    <div class="app-container">
+
+        <main>
+            <div class="page-bar">
+                <div class="greetings">
+                    <h2>Hello, user!</h2>
+                </div>
+                <div class="date">
+                    <div class="date-choice">
+                        <table>
+                            <tr>
+                                <th>
+                                    <a href="#" class="this-month">This month</a>
+                                </th>
+                                <th>
+                                    <a href="#" class="last-month">Last month</a>
+                                </th>
+                                <th>
+                                    <a href="#" class="this-year">This year</a>
+                                </th>
+                                <th>
+                                    <a href="#" class="last-12-month">Last 12 month</a>
+                                </th>
+                            </tr>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+
+            <section class="money">
+                <div class="balance">
+                    <h3 class="money-type">
+                        balance
+                    </h3>
+                    <span class="amount">
+                        $5206.50
+                    </span>
+                </div>
+                <div class="incomes">
+                    <h3 class="money-type">
+                        Income
+                    </h3>
+                    <span class="amount">
+                        $9400.00
+                    </span>
+                </div>
+                <div class="expenses">
+                    <h3 class="money-type">
+                        Expenses
+                    </h3>
+                    <span class="amount">
+                        $3400.00
+                    </span>
+                </div>
+            </section>
+
+            <section class="transaction-type">
+                <div class="action">
+                    <a href="#" class="action-chosen">
+                        <div class="image">
+                            <img src="images/add-income.png" alt="">
+                        </div>
+                        <div class="add-income">
+                            <h3 class="transaction-name">
+                                Add income
+                            </h3>
+                            <span class="transaction-description">
+                                Create an income manually
+                            </span>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="action">
+                    <a href="#" class="action-chosen">
+                        <div class="image">
+                            <img src="images/expenses.png" alt="">
+                        </div>
+                        <div class="add-expenses">
+                            <h3 class="transaction-name">
+                                Add expense
+                            </h3>
+                            <span class="transaction-description">
+                                Create an expense manually.
+                            </span>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="action">
+                    <a href="#" class="action-chosen">
+                        <div class="image">
+                            <img src="images/transfer.jpeg" alt="" class="transfer-image">
+                        </div>
+                        <div class="Transfer-money">
+                            <h3 class="transaction-name">
+                                Transfer money
+                            </h3>
+                            <span class="transaction-description">
+                                Select the amount and make a transfer
+                            </span>
+                        </div>
+                    </a>
+                </div>
+            </section>
+
+            <section class="recap">
+                <div class="chart">
+                    <h2 class="analysis">
+                        Expenses by categories
+                    </h2>
+                    <div class="chart-container">
+                        <canvas class="expense-chart">
+
+                        </canvas>
+                        <ul class="legend"></ul>
+                    </div>
+
+                </div>
+                <div class="transaction-history">
+                    <div class="text">
+                        <h2 class="last-transaction">
+                            Last transaction
+                        </h2>
+                        <span class="explaination">
+                            Check your last transactions
+                        </span>
+                    </div>
+                    <div class="table-lasttransactionrecap">
+                        <table>
+                            <tr>
+                                <th>Description</th>
+                                <th>method</th>
+                                <th>date</th>
+                                <th>amount</th>
+                            </tr>
+                            <tr>
+                                <td>netflix</td>
+                                <td>bank account</td>
+                                <td>2024/01/04</td>
+                                <td>$128.90</td>
+                            </tr>
+                            <tr>
+                                <td>apple music</td>
+                                <td>credit card</td>
+                                <td>2024/11/04</td>
+                                <td>$18.90</td>
+                            </tr>
+                            <tr>
+                                <td>spotify</td>
+                                <td>bank account</td>
+                                <td>2024/05/24</td>
+                                <td>$10</td>
+                            </tr>
+                            <tr>
+                            <tr>
+                                <td>Orlando Rodrigues</td>
+                                <td>Bank account</td>
+                                <td>2024/04/01</td>
+                                <td>+$750.00</td>
+                            </tr>
+                            <tr>
+                                <td>Spotify</td>
+                                <td>Credit card</td>
+                                <td>2024/03/29</td>
+                                <td>-$19.90</td>
+                            </tr>
+                            <tr>
+                                <td>Carl Andrew</td>
+                                <td>Bank account</td>
+                                <td>2024/03/27</td>
+                                <td>+$400.00</td>
+                            </tr>
+                            <tr>
+                                <td>Carrefour Market</td>
+                                <td>Credit card</td>
+                                <td>2024/03/26</td>
+                                <td>-$64.33</td>
+                            </tr>
+                            <tr>
+                                <td>Amazon</td>
+                                <td>Credit card</td>
+                                <td>2024/03/24</td>
+                                <td>-$147.90</td>
+                            </tr>
+                            <tr>
+                                <td>Shopify</td>
+                                <td>Credit card</td>
+                                <td>2024/03/21</td>
+                                <td>-$57.98</td>
+                            </tr>
+
+                        </table>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
